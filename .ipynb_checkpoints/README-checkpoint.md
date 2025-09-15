@@ -78,27 +78,27 @@ Pattern-Project/
 ## Screenshots
 
 <p align="center">
-  <img src="Patterns/Screenshots/ss1.png" width="200">
-  <img src="Patterns/Screenshots/ss2.png" width="200">
-  <img src="Patterns/Screenshots/ss3.png" width="200">
+  <img src="Screenshots/ss1.png" width="200">
+  <img src="Screenshots/ss2.png" width="200">
+  <img src="Screenshots/ss3.png" width="200">
 </p>
 
 <p align="center">
-  <img src="Patterns/Screenshots/ss4.png" width="200">
-  <img src="Patterns/Screenshots/ss5.png" width="200">
-  <img src="Patterns/Screenshots/ss6.png" width="200">
+  <img src="Screenshots/ss4.png" width="200">
+  <img src="Screenshots/ss5.png" width="200">
+  <img src="Screenshots/ss6.png" width="200">
 </p>
 
 <p align="center">
-  <img src="Patterns/Screenshots/ss7.png" width="200">
-  <img src="Patterns/Screenshots/ss8.png" width="200">
-  <img src="Patterns/Screenshots/ss9.png" width="200">
+  <img src="Screenshots/ss7.png" width="200">
+  <img src="Screenshots/ss8.png" width="200">
+  <img src="Screenshots/ss9.png" width="200">
 </p>
 
 <p align="center">
-  <img src="Patterns/Screenshots/ss10.png" width="200">
-  <img src="Patterns/Screenshots/ss11.png" width="200">
-  <img src="Patterns/Screenshots/ss12.png" width="200">
+  <img src="Screenshots/ss10.png" width="200">
+  <img src="Screenshots/ss11.png" width="200">
+  <img src="Screenshots/ss12.png" width="200">
 </p>
 
 ## Why Patterns Are Useful
