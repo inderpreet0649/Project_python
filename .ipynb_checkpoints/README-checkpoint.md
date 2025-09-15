@@ -6,7 +6,7 @@ It is designed for **beginners** and **intermediate learners** to practice loops
 
 ---
 
-## ✨ Features
+## Features
 - A collection of **different patterns** – from basic to advanced.
 - Well-structured **Jupyter Notebook** for easy understanding.
 - Clean and readable **Python code** with explanations.
@@ -14,7 +14,7 @@ It is designed for **beginners** and **intermediate learners** to practice loops
 
 ---
 
-## 📚 Patterns Included
+## Patterns Included
 
 | # | Pattern Name            | Description |
 |---|-------------------------|-------------|
@@ -27,11 +27,13 @@ It is designed for **beginners** and **intermediate learners** to practice loops
 | 7 | Number Patterns         | Triangular and pyramid patterns with numbers. |
 | 8 | Star Patterns           | Various designs made using `*`. |
 | 9 | Mixed Patterns          | Creative patterns combining multiple shapes. |
- _More patterns will be added over time as I practise more._
+ 
+ 
+More patterns will be added over time as I practise more._
 
 ---
 
-## 🛠 Requirements
+## Requirements
 
 Before you run the notebook, make sure you have:
 
@@ -41,7 +43,7 @@ Before you run the notebook, make sure you have:
 
 ---
 
-## ✨ What’s Inside
+## What’s Inside
 
 This repository contains a variety of **pattern-printing programs** (star, number, alphabet, pyramid, etc.) written in Python.  
 Everything is in a Jupyter Notebook,so you can run step-by-step, see output, tweak, and learn.
@@ -73,31 +75,31 @@ Pattern-Project/
 │    └── ss12.png
 │── README.md               # Project documentation
 
-## Screenshots 
+## Screenshots
 
-![ss1](Screenshots/ss1.png)
+<p align="center">
+  <img src="Patterns/Screenshots/ss1.png" width="200">
+  <img src="Patterns/Screenshots/ss2.png" width="200">
+  <img src="Patterns/Screenshots/ss3.png" width="200">
+</p>
 
-![ss2](Screenshots/ss2.png)
+<p align="center">
+  <img src="Patterns/Screenshots/ss4.png" width="200">
+  <img src="Patterns/Screenshots/ss5.png" width="200">
+  <img src="Patterns/Screenshots/ss6.png" width="200">
+</p>
 
-![ss3](Screenshots/ss3.png)
+<p align="center">
+  <img src="Patterns/Screenshots/ss7.png" width="200">
+  <img src="Patterns/Screenshots/ss8.png" width="200">
+  <img src="Patterns/Screenshots/ss9.png" width="200">
+</p>
 
-![ss4](Screenshots/ss4.png)
-
-![ss5](Screenshots/ss5.png)
-
-![ss6](Screenshots/ss6.png)
-
-![ss7](Screenshots/ss7.png)
-
-![ss8](Screenshots/ss8.png)
-
-![ss9](Screenshots/ss9.png)
-
-![ss10](Screenshots/ss10.png)
-
-![ss11](Screenshots/ss11.png)
-
-![ss12](Screenshots/ss12.png)
+<p align="center">
+  <img src="Patterns/Screenshots/ss10.png" width="200">
+  <img src="Patterns/Screenshots/ss11.png" width="200">
+  <img src="Patterns/Screenshots/ss12.png" width="200">
+</p>
 
 ## Why Patterns Are Useful
 
@@ -112,7 +114,7 @@ Pattern-Project/
 ## License  
 This project is licensed under the MIT License – feel free to use, modify, and share with proper credits.
 
-## Author
-Name :- Inderpreet Kaur
-Email :- inderpreetkaur0649@gmail.com
-Linkidin :- www.linkedin.com/in/inderpreet-kaur-613b1437b
+## Contact
+Name :- Inderpreet Kaur  
+Email :- inderpreetkaur0649@gmail.com  
+Linkidin :- www.linkedin.com/in/inderpreet-kaur-613b1437b  
